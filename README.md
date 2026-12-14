@@ -66,7 +66,7 @@
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| **[Datademy](https://github.com/dazztyn/Datademy)** | Aplicación web que extrae respuestas de formularios de Google, con el fin de centralizar el cálculo y visualización de datos estadísticos, y de automatizar la generación de informes en Google Docs mediante plantillas. | NestJS, React, React Native, MongoDB, Redis, Google Workspace APIs. |
+| **[Datademy](https://github.com/dazztyn/Datademy)** | Aplicación web que extrae respuestas de formularios de Google, con el fin de centralizar cálculos, visualización e interpretación de datos estadísticos, y de automatizar la generación de informes en Google Docs mediante plantillas. | NestJS, React, React Native, MongoDB, Redis, Google Workspace APIs. |
 | **[IntelItalia](https://github.com/dazztyn/IntelItalia)** | Plataforma escolar que recopila datos desde calificaciones, documentos y asistencia con el fin de armar un sistema de alertas para identificar bajo rendimiento en alumnos, consultar detalles generales o por perfiles, y tomar medidas de forma temprana.  | NestJS, React, MongoDB, Redis. |
 | **[TutorMatch](https://github.com/dazztyn/BFF-TutorMatch)** | Plataforma de agenda de tutorías donde un estudiante puede inscribirse como alumno y/o tutor, consultar avisos, subir/descargar archivos, e interactuar con un agente de IA integrado vía MCP para agilizar la búsqueda y reserva de sesiones. | NestJS, Spring Boot, Go, React, PostgreSQL, MongoDB, Gemini. |
 | **[LesGo](https://github.com/PA1IN/Proyecto-SI-2)** | Módulo de Inventario para ERP basado en un Ecommerce, con integración entre módulos que permite la gestión de stock de productos, catálogo, y registro de movimientos en una base de datos centralizada. | NestJS, React, PostgreSQL, Neon. |
