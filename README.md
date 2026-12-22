@@ -1,4 +1,5 @@
-<h1 align="center">¡Hola! Soy Vicente 👋</h1>
+<!-- Color: color=0:INICIO,100:FIN (hex sin #). Usa los mismos valores en el footer. -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:361bd1,100:de7716&height=200&section=header&text=Vicente%20Ruiz&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%E2%80%A2%20Automatizaci%C3%B3n%20%E2%80%A2%20Software%20a%20medida%20%E2%80%A2%20Desarrollo%20web&descSize=18&descAlignY=55" width="100%" alt="Vicente Ruiz">
 
 <img align="right" src="assets/gif1.gif" width="330">
 
@@ -10,7 +11,6 @@
 - 💬 Inglés nivel intermedio - alto.
 - 👤 Me interesa aprender a utilizar nuevas herramientas de forma continua y aumentar mi conocimiento en múltiples aspectos.
 - 🎲 Como pasatiempos, disfruto de los videojuegos, escuchar música y ver series o anime.
-
 
 ## Stack técnológico
 
@@ -44,7 +44,6 @@
 ![GitHub](https://img.shields.io/badge/GitHub-8f31ab?style=flat-square&logo=github&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-
 ## Actualmente aprendiendo
 
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
@@ -58,9 +57,6 @@
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
 ## Proyectos destacados
 
@@ -79,11 +75,10 @@
 | **[NombreDelProyecto](https://github.com/dazztyn/NombreDelRepo)** | Descripción breve del proyecto. | Tecnología 1, Tecnología 2. |
 -->
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
+<!-- Agrega aquí tus badges: por ahora LinkedIn y, más adelante, tu portafolio -->
+<!--
 ## Contacto
 
-<!-- Agrega aquí tus badges: por ahora LinkedIn y, más adelante, tu portafolio -->
 <p>
   <a href="TU_LINK_DE_LINKEDIN">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
@@ -91,30 +86,32 @@
   <a href="TU_LINK_DE_PORTAFOLIO">
     <img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio">
   </a>
-  <!--
-    Otros badges que puedes copiar y pegar cuando los tengas listos:
-
-    Correo:
-    <a href="mailto:TU_CORREO">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-    </a>
-
-    GitHub:
-    <a href="https://github.com/dazztyn">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-    </a>
-
-    Instagram:
-    <a href="TU_LINK_DE_INSTAGRAM">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-    </a>
-  -->
 </p>
+-->
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+<!--
+  Otros badges que puedes copiar y pegar cuando los tengas listos:
+
+  Correo:
+  <a href="mailto:TU_CORREO">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+
+  GitHub:
+  <a href="https://github.com/dazztyn">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+
+  Instagram:
+  <a href="TU_LINK_DE_INSTAGRAM">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+-->
 
 <div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dazztyn&show_icons=true&theme=dark&hide_border=true)
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:361bd1,100:de7716&height=100&section=footer" width="100%" alt="">
