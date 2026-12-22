@@ -108,10 +108,11 @@
   </a>
 -->
 
+## Estadísticas de GitHub
+
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dazztyn&show_icons=true&theme=dark&hide_border=true)
-
+  <img src="https://github-readme-stats.vercel.app/api?username=dazztyn&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="Estadísticas de GitHub">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dazztyn&layout=compact&theme=tokyonight&hide_border=true&hide=css" height="165" alt="Lenguajes más usados">
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:361bd1,100:de7716&height=100&section=footer" width="100%" alt="">
